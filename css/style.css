@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image:url(../shinyblue.jpg) ;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-position: center;
+    }
+.signup-container {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    margin: 8px auto;
+    width: 400px;
+    text-align: center;
+    opacity: 0.6;
+}
+.signup-container h1 {
+    margin-bottom: 30px;
+    color: #0567e7;
+}
+.input-box {
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    border: 1px solid #ccc;
+    outline: none;
+    background-color: transparent;
+}
+.btn {
+    background-color: #1f467a;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+.btn:hover {
+    background-color: #aac0dd;
+    transition: ease-in-out 0.3s;
+}
+.sugar {
+    background-color: #4e76aa;
+    width: 49%;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    position: center;
+}
+.sugar:hover {
+    background-color: #aac0dd;
+    transition: ease-in-out 0.3s;
+}
+.google-logo {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+.facebook-logo {
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+.instagram-logo {
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+a {
+    text-decoration: none;
+}
+hr {
+    margin-top: 20px 0;
+    width: 80%;
+}
+.groundnut {
+    margin: -19px auto 10px;
+    width: 30px;
+}
+
+.user-logo { max-width: 70px; 
+height: auto;
+margin-top: -50px;
+}
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: none;
+    color: white;
+    opacity: 0.7;
+}
+/* desktop */
+@media (max-width: 1024px) {
+    /* Add responsive styles here */
+}
+/* tablet */
+@media (max-width: 768px) {
+    .signup-container {
+        width: 90%;
+        padding: 15px;
+    }
+}
+/* mobile */
+@media (max-width: 480px) {
+        .signup-container {
+            width: 100%;
+            padding: 10px;
+        }
+    }
